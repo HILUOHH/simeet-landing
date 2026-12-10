@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>simeet.com 出售 — 一口价域名交易</title>
+<meta name="description" content="simeet.com 精品域名出售，发音简洁、品牌感强，适合社交 / 会议 / 生活方式类产品。一口价直接购买，安全过户。">
+<style>
+  :root{
+    --md-primary:#1a56db;
+    --md-primary-hover:#0f3fb3;
+    --md-on-primary:#ffffff;
+    --md-bg:#f7f8fb;
+    --md-surface:#ffffff;
+    --md-on-surface:#15171c;
+    --md-on-surface-variant:#5b6472;
+    --md-outline:#e3e6ee;
+    --md-radius:14px;
+    --md-radius-sm:10px;
+    --md-elevation:0 1px 2px rgba(21,23,28,.04),0 4px 16px rgba(21,23,28,.06);
+    --font:"Google Sans","Roboto","Segoe UI",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--font);
+    background:var(--md-bg);
+    color:var(--md-on-surface);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ===== Top bar ===== */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--md-outline);
+  }
+  .topbar-inner{
+    max-width:1120px;margin:0 auto;
+    padding:10px 20px;
+    display:flex;align-items:center;gap:14px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:.2px}
+  .brand-logo{
+    width:28px;height:28px;border-radius:8px;
+    background:var(--md-primary);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:700;
+  }
+  .topbar-spacer{flex:1}
+  .topbar-link{font-size:13px;color:var(--md-on-surface-variant);text-decoration:none;padding:6px 10px;border-radius:8px}
+  .topbar-link:hover{background:var(--md-bg);color:var(--md-on-surface)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    font-family:inherit;font-size:14px;font-weight:500;
+    padding:9px 18px;border-radius:999px;
+    text-decoration:none;cursor:pointer;border:none;
+    transition:background .15s ease,box-shadow .15s ease,transform .1s ease;
+  }
+  .btn-primary{background:var(--md-primary);color:var(--md-on-primary)}
+  .btn-primary:hover{background:var(--md-primary-hover);box-shadow:var(--md-elevation)}
+  .btn-primary:active{transform:scale(.97)}
+  .btn-tonal{background:#e8efff;color:var(--md-primary)}
+  .btn-tonal:hover{background:#d8e4fb}
+  .btn-lg{padding:13px 28px;font-size:15px}
+
+  /* ===== Hero ===== */
+  .hero{
+    max-width:1120px;margin:0 auto;
+    padding:56px 20px 40px;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:12px;font-weight:500;color:var(--md-primary);
+    background:#e8efff;border-radius:999px;padding:5px 12px;margin-bottom:18px;
+  }
+  .badge-dot{width:6px;height:6px;border-radius:50%;background:var(--md-primary)}
+  h1{
+    font-size:clamp(34px,5vw,52px);
+    font-weight:700;letter-spacing:-.5px;line-height:1.15;margin-bottom:14px;
+  }
+  h1 .domain{color:var(--md-primary)}
+  .hero p.lead{
+    font-size:16px;color:var(--md-on-surface-variant);
+    max-width:520px;margin-bottom:28px;
+  }
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .hero-meta{
+    margin-top:22px;display:flex;gap:22px;flex-wrap:wrap;
+    font-size:12.5px;color:var(--md-on-surface-variant);
+  }
+  .hero-meta span{display:flex;align-items:center;gap:5px}
+
+  /* Price card */
+  .price-card{
+    background:var(--md-surface);
+    border-radius:var(--md-radius);
+    box-shadow:var(--md-elevation);
+    padding:28px;
+  }
+  .price-card .label{font-size:12.5px;color:var(--md-on-surface-variant);margin-bottom:4px}
+  .price-amount{
+    font-size:38px;font-weight:700;letter-spacing:-1px;margin-bottom:2px;
+  }
+  .price-amount .currency{font-size:20px;color:var(--md-on-surface-variant);font-weight:500;margin-right:2px}
+  .price-note{font-size:12px;color:#9aa3b2;margin-bottom:20px}
+  .price-divider{height:1px;background:var(--md-outline);margin:18px 0}
+  .kv-row{display:flex;justify-content:space-between;font-size:13.5px;padding:6px 0}
+  .kv-row .k{color:var(--md-on-surface-variant)}
+  .kv-row .v{font-weight:500}
+  .price-card .btn{width:100%;margin-top:10px}
+
+  /* ===== Value props ===== */
+  .section{max-width:1120px;margin:0 auto;padding:44px 20px}
+  .section-title{font-size:13px;font-weight:600;color:var(--md-primary);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+  .section h2{font-size:26px;font-weight:700;letter-spacing:-.3px;margin-bottom:26px}
+  .props-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .prop{
+    background:var(--md-surface);border-radius:var(--md-radius);
+    padding:20px;box-shadow:var(--md-elevation);
+  }
+  .prop-icon{
+    width:36px;height:36px;border-radius:10px;background:#e8efff;color:var(--md-primary);
+    display:flex;align-items:center;justify-content:center;margin-bottom:12px;
+  }
+  .prop h3{font-size:15px;font-weight:600;margin-bottom:6px}
+  .prop p{font-size:13px;color:var(--md-on-surface-variant);line-height:1.55}
+
+  /* ===== Why / about ===== */
+  .why-wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+  .why-list{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .why-list li{
+    display:flex;gap:12px;align-items:flex-start;
+    font-size:14.5px;color:var(--md-on-surface);
+  }
+  .why-check{
+    flex-shrink:0;width:22px;height:22px;border-radius:50%;
+    background:var(--md-primary);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:12px;margin-top:2px;
+  }
+  .pronounce-card{
+    background:var(--md-surface);border-radius:var(--md-radius);
+    box-shadow:var(--md-elevation);padding:24px;
+  }
+  .pronounce-card .phon{
+    font-size:18px;font-weight:600;color:var(--md-primary);margin:6px 0 2px;
+  }
+  .pronounce-card .etym{font-size:13px;color:var(--md-on-surface-variant);margin-bottom:14px}
+  .pronounce-card .split{
+    display:flex;gap:8px;font-size:14px;font-weight:600;
+  }
+  .split span{background:#e8efff;color:var(--md-primary);padding:8px 14px;border-radius:var(--md-radius-sm)}
+
+  /* ===== Process ===== */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:step}
+  .step{
+    background:var(--md-surface);border-radius:var(--md-radius);
+    padding:22px;box-shadow:var(--md-elevation);position:relative;
+  }
+  .step-num{
+    width:26px;height:26px;border-radius:50%;
+    background:var(--md-primary);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-size:13px;font-weight:700;margin-bottom:12px;
+  }
+  .step h3{font-size:15px;font-weight:600;margin-bottom:5px}
+  .step p{font-size:13px;color:var(--md-on-surface-variant)}
+
+  /* ===== FAQ ===== */
+  .faq-item{
+    background:var(--md-surface);border-radius:var(--md-radius);
+    box-shadow:var(--md-elevation);padding:18px 22px;margin-bottom:12px;
+  }
+  .faq-item summary{
+    cursor:pointer;font-size:14.5px;font-weight:600;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";color:var(--md-primary);font-size:18px;font-weight:400}
+  .faq-item[open] summary::after{content:"–"}
+  .faq-item p{font-size:13.5px;color:var(--md-on-surface-variant);margin-top:10px}
+
+  /* ===== CTA banner ===== */
+  .cta{
+    background:linear-gradient(135deg,#1a56db,#0f3fb3);
+    border-radius:var(--md-radius);
+    padding:44px 36px;color:#fff;
+    display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+  }
+  .cta h2{font-size:26px;font-weight:700;margin-bottom:6px}
+  .cta p{font-size:14px;opacity:.85}
+  .cta .btn-primary{background:#fff;color:var(--md-primary)}
+  .cta .btn-primary:hover{background:#e8efff}
+
+  /* ===== Footer ===== */
+  footer{
+    border-top:1px solid var(--md-outline);margin-top:30px;
+    padding:22px 20px;text-align:center;
+    font-size:12.5px;color:var(--md-on-surface-variant);
+  }
+  footer a{color:var(--md-primary);text-decoration:none}
+
+  /* ===== Responsive ===== */
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr;padding:36px 20px 24px}
+    .why-wrap{grid-template-columns:1fr}
+    .topbar-link{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-logo">S</div>
+      simeet.com
+    </div>
+    <div class="topbar-spacer"></div>
+    <a class="topbar-link" href="#why">域名亮点</a>
+    <a class="topbar-link" href="#process">交易流程</a>
+    <a class="topbar-link" href="#faq">常见问题</a>
+    <a class="btn btn-primary" href="mailto:placeholder@example.com?subject=关于%20simeet.com%20的购买咨询">立即购买</a>
+  </div>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div>
+    <div class="badge"><span class="badge-dot"></span> 精品品牌域名 · 一口价出售</div>
+    <h1><span class="domain">simeet.com</span><br>正在出售</h1>
+    <p class="lead">发音清晰、拼写简短、全球通用的英文品牌域名。天然契合「社交 / 会议 / 同城见面 / 生活方式」类产品，注册多年，可安全过户到你的账户。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="mailto:placeholder@example.com?subject=关于%20simeet.com%20的购买咨询">
+        一口价购买
+      </a>
+      <a class="btn btn-tonal btn-lg" href="#why">了解域名亮点</a>
+    </div>
+    <div class="hero-meta">
+      <span>✓ .com 国际顶级域名</span>
+      <span>✓ 一口价 · 无议价</span>
+      <span>✓ 平台担保 · 安全过户</span>
+    </div>
+  </div>
+
+  <div class="price-card">
+    <div class="label">售价（一口价）</div>
+    <div class="price-amount"><span class="currency">¥</span>6,800</div>
+    <div class="price-note">或等价 $999 USD · 价格不再接受议价</div>
+    <div class="price-divider"></div>
+    <div class="kv-row"><span class="k">域名</span><span class="v">simeet.com</span></div>
+    <div class="kv-row"><span class="k">后缀</span><span class="v">.com 顶级域</span></div>
+    <div class="kv-row"><span class="k">域名年龄</span><span class="v">多年持有</span></div>
+    <div class="kv-row"><span class="k">过户方式</span><span class="v">注册商转移 / PUSH</span></div>
+    <div class="kv-row"><span class="k">预计耗时</span><span class="v">1–7 天完成</span></div>
+    <div class="kv-row"><span class="k">联系方式</span><span class="v">邮箱直联</span></div>
+    <a class="btn btn-primary" href="mailto:placeholder@example.com?subject=关于%20simeet.com%20的购买咨询&body=你好，我想购买%20simeet.com%20，一口价%20¥6,800%20。请告知过户方式与收款账户。">发起购买邮件</a>
+  </div>
+</section>
+
+<!-- Value props -->
+<section class="section">
+  <div class="section-title">为什么值得买</div>
+  <h2>短、好记、能注册就是品牌</h2>
+  <div class="props-grid">
+    <div class="prop">
+      <div class="prop-icon">⚡</div>
+      <h3>拼写简单</h3>
+      <p>仅 6 个字母，s-i-m-e-e-t，听一遍就能拼对，口播传播零成本。</p>
+    </div>
+    <div class="prop">
+      <div class="prop-icon">🌐</div>
+      <h3>英语国家通用</h3>
+      <p>发音接近 "see meet"，英美用户一看就懂，适合面向全球的产品。</p>
+    </div>
+    <div class="prop">
+      <div class="prop-icon">💡</div>
+      <h3>多场景适配</h3>
+      <p>可做陌生人社交、视频会议、同城约见、活动平台、生活服务类品牌。</p>
+    </div>
+    <div class="prop">
+      <div class="prop-icon">🛡️</div>
+      <h3>资产干净</h3>
+      <p>无历史纠纷、无违规备案记录、无被墙风险，可直接建站落地。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Why / pronunciation -->
+<section class="section" id="why">
+  <div class="why-wrap">
+    <div>
+      <div class="section-title">域名含义</div>
+      <h2>拆解开看，就是现成的品牌故事</h2>
+      <ul class="why-list">
+        <li><span class="why-check">✓</span><span><strong>See</strong>（看见）+ <strong>Meet</strong>（相遇）：天然叙事——让每一次相见都被看见。</span></li>
+        <li><span class="why-check">✓</span><span><strong>Sim</strong>（simulator / simple）：可做模拟类、简易工具类产品的品牌前缀。</span></li>
+        <li><span class="why-check">✓</span><span>双 E 结尾在英文中视觉稳定，商标近似度低，注册品牌时更容易通过。</span></li>
+        <li><span class="why-check">✓</span><span>没有数字、没有连字符、没有容易混淆的字母（如 0/O、1/l）。</span></li>
+      </ul>
+    </div>
+    <div class="pronounce-card">
+      <div class="label" style="font-size:12.5px;color:var(--md-on-surface-variant)">发音 / 拆分</div>
+      <div class="phon">/siː.miːt/</div>
+      <div class="etym">读起来像 "see-meet"，两个音节，朗朗上口。</div>
+      <div class="split">
+        <span>see</span>
+        <span>me</span>
+        <span>et</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="section" id="process">
+  <div class="section-title">交易流程</div>
+  <h2>三步完成过户，全程安全</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h3>邮件确认意向</h3>
+      <p>点击页面上的购买按钮，发邮件确认一口价，我会在 24 小时内回复。</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h3>支付与发起转移</h3>
+      <p>通过你方便的方式付款（支持平台担保交易更稳妥），我同步发起注册商转移 / PUSH。</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h3>过户完成交付</h3>
+      <p>域名进入你的账户，可直接绑定建站。交易完成后提供 30 天内协助。</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="section-title">常见问题</div>
+  <h2>买家最常问的几个问题</h2>
+
+  <details class="faq-item">
+    <summary>价格还能再商量吗？</summary>
+    <p>这是一口价域名，已按市场可接受的区间定到低点，不再接受议价。如你真心想买，直接邮件联系即可快速成交。</p>
+  </details>
+  <details class="faq-item">
+    <summary>过户需要多久？</summary>
+    <p>如果走注册商账户 PUSH，通常当天即可完成；如果走 registrar transfer（60 天转移码方式），一般 3–7 天。</p>
+  </details>
+  <details class="faq-item">
+    <summary>支持第三方担保交易吗？</summary>
+    <p>支持。如果你担心直接付款，可以使用 Escrow.com、阿里云域名交易、西部数码中介等平台，费用各半。</p>
+  </details>
+  <details class="faq-item">
+    <summary>域名有历史内容或负面记录吗？</summary>
+    <p>域名干净，长期持有未建站，无历史不良备案、无被墙、无黑帽 SEO 痕迹。可提供 Wayback Machine 截图供你自查。</p>
+  </details>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="cta">
+    <div>
+      <h2>想好了？现在就买</h2>
+      <p>占位邮箱可换为你的真实邮箱，直接点按钮就能发起邮件。</p>
+    </div>
+    <a class="btn btn-primary btn-lg" href="mailto:placeholder@example.com?subject=关于%20simeet.com%20的购买咨询">购买 simeet.com</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 simeet.com · 本页用于域名出售展示 · <a href="mailto:placeholder@example.com">联系卖家</a>
+</footer>
+
+</body>
+</html>

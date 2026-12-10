@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Screenshots / tooling caches (not part of the site)
+.screenshots/
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.local
+*.log
