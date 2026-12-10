@@ -223,8 +223,8 @@
   footer a{color:var(--md-primary);text-decoration:none}
 
   /* i18n: hide inactive language */
-  [data-lang].zh-only, html.lang-en .zh-only{display:none}
-  html.lang-zh .en-only{display:none}
+  body.lang-en .zh-only{display:none !important}
+  body.lang-zh .en-only{display:none !important}
 
   /* ===== Responsive ===== */
   @media (max-width:860px){
